@@ -1,0 +1,10 @@
+datasets
+pandas
+numpy
+scikit-learn
+sentence-transformers
+chromadb
+matplotlib
+ollama
+jupyter
+ipykernel

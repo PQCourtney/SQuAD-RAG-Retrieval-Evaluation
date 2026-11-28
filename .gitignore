@@ -221,3 +221,42 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific exclusions
+
+# Local Python environment
+.venv/
+venv/
+
+# Persistent vector database
+chroma_db/
+chroma/
+
+# Downloaded datasets and model caches
+data/
+cache/
+.cache/
+models/
+hf_cache/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+
+# Large generated files
+*.sqlite3
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.npy
+*.npz
+
+# Local editor and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
