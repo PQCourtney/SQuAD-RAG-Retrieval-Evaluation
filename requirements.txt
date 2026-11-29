@@ -1,10 +1,25 @@
+
+# Data loading and manipulation
 datasets
 pandas
 numpy
+
+# Traditional NLP and retrieval
 scikit-learn
+
+# Semantic embeddings
+torch==2.8.0
 sentence-transformers
+
+# Vector database
 chromadb
+
+# Data visualization
 matplotlib
+
+# Local language model integration
 ollama
+
+# Notebook environment
 jupyter
 ipykernel
