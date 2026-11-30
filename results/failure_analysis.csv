@@ -1,0 +1,4 @@
+question,primary_cause,failure_description,appropriate_abstention,possible_improvement
+Which company has been able to air multiple ads at a steep discount?,Retrieval,Retrieved passages from the correct article but failed to identify the specific relationship being asked about.,True,Cross-encoder reranking or hybrid retrieval.
+Who fought in the great Northern war?,Retrieval,Retrieved passages containing unrelated monetary figures rather than the cost of ancillary Super Bowl events.,True,Hybrid retrieval and improved passage-level ranking.
+What Denver player caught the ball 76 times in the 2015 season?,Retrieval,"The question lacked specific identifying information, resulting in retrieval of unrelated historical and religious passages.",True,Query clarification or contextual query expansion.

@@ -1,25 +1,25 @@
 
-# Data loading and manipulation
-datasets
-pandas
-numpy
+# data loading and manipulation
+datasets==5.2.0
+pandas==3.1.1
+numpy==2.5.5
 
-# Traditional NLP and retrieval
-scikit-learn
+# traditional NLP and retrieval
+scikit-learn==1.9.1
 
-# Semantic embeddings
+# semantic embeddings
 torch==2.8.0
-sentence-transformers
+sentence-transformers==6.3.0
 
-# Vector database
-chromadb
+# vector database
+chromadb==1.5.9
 
-# Data visualization
-matplotlib
+# data visualization
+matplotlib==3.11.2
 
-# Local language model integration
-ollama
+# local language model integration
+ollama==0.6.3
 
-# Notebook environment
-jupyter
-ipykernel
+# notebook environment
+jupyter==1.1.1
+ipykernel==7.4.0
